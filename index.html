@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>National Sports Zone — Premium Jerseys in Lakshmipur</title>
+<meta name="description" content="National Sports Zone, Lakshmipur — premium football jerseys. Cash on Delivery, bKash & Nagad. Order on WhatsApp 01878575412.">
+<meta property="og:title" content="National Sports Zone">
+<meta property="og:description" content="Play • Wear • Be Inspired — Premium jerseys, Cash on Delivery all over Bangladesh.">
+<meta property="og:image" content="assets/hero-navy.jpg">
+<meta name="theme-color" content="#040d21">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#040d21;--surface:#0a1a36;--surface2:#0e2247;--accent:#2b7de9;--accent2:#38b6ff;--text:#eef4ff;--muted:#9db4d8;--border:#1c3560;--green:#22c55e;--gold:#f5b921}
+body{background:var(--bg);color:var(--text);font-family:'Hind Siliguri',system-ui,sans-serif}
+h1,h2,h3,.cond{font-family:'Barlow Condensed',sans-serif;letter-spacing:.02em}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+.announce{background:linear-gradient(90deg,#065f46,#059669);overflow:hidden;white-space:nowrap;padding:7px 0;font-weight:600;font-size:14px}
+.announce span{display:inline-block;padding-left:100%;animation:marq 18s linear infinite}
+.announce:hover span{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-100%)}}
+header{position:sticky;top:0;z-index:50;background:rgba(4,13,33,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.head{display:flex;align-items:center;gap:14px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
+.logo b{font-family:'Barlow Condensed';font-size:22px;line-height:1}
+.logo small{color:var(--accent2);font-size:11px;letter-spacing:.14em}
+.search{flex:1;position:relative}
+.search input{width:100%;padding:11px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:15px;outline:none}
+.search input:focus{border-color:var(--accent)}
+.suggest{position:absolute;top:110%;left:0;right:0;background:var(--surface2);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:none;z-index:60}
+.suggest div{padding:10px 14px;cursor:pointer;display:flex;gap:10px;align-items:center}
+.suggest div:hover{background:var(--surface)}
+.suggest img{width:38px;height:38px;object-fit:cover;border-radius:8px}
+.iconbtn{position:relative;background:var(--surface);border:1px solid var(--border);color:var(--text);width:44px;height:44px;border-radius:50%;font-size:19px}
+.badge{position:absolute;top:-4px;right:-4px;background:#e11d48;color:#fff;font-size:11px;min-width:19px;height:19px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-weight:700}
+nav{display:flex;gap:4px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{background:none;border:none;color:var(--muted);font-weight:600;font-size:15px;padding:7px 13px;border-radius:999px;white-space:nowrap}
+nav button.on,nav button:hover{background:var(--accent);color:#fff}
+.hero{position:relative;border-radius:20px;overflow:hidden;margin:18px 0}
+.hero img{width:100%;height:min(52vw,460px);object-fit:cover}
+.hero .over{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,13,33,.88),rgba(4,13,33,.15));display:flex;flex-direction:column;justify-content:center;padding:28px}
+.hero h1{font-size:clamp(34px,6vw,64px);line-height:1.02;text-transform:uppercase}
+.hero h1 em{color:var(--accent2);font-style:normal}
+.hero p{color:var(--muted);max-width:460px;margin:10px 0 18px;font-size:17px}
+.btn{background:var(--accent);color:#fff;border:none;padding:13px 26px;border-radius:999px;font-weight:700;font-size:16px;display:inline-block}
+.btn:hover{background:#1d6ad4}
+.btn.ghost{background:transparent;border:1px solid var(--accent2);color:var(--accent2)}
+.btn.green{background:#16a34a}
+.btn.wa{background:#25d366;color:#06351b}
+section{padding:26px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:16px}
+.sec-head h2{font-size:32px;text-transform:uppercase}
+.sec-head h2 em{color:var(--accent2);font-style:normal}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.cat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 14px;text-align:center;cursor:pointer}
+.cat:hover{border-color:var(--accent)}
+.cat .ic{font-size:34px}
+.cat b{display:block;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;cursor:pointer;position:relative}
+.card:hover{border-color:var(--accent);transform:translateY(-2px);transition:.2s}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .bd{padding:12px}
+.card h3{font-size:19px}
+.price{color:var(--accent2);font-weight:700;font-size:18px}
+.price s{color:var(--muted);font-size:14px;font-weight:400}
+.tag{position:absolute;top:10px;left:10px;background:#e11d48;color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;z-index:2}
+.tag.new{background:var(--green)}
+.tag.feat{background:var(--gold);color:#3a2a00}
+.stock{font-size:13px;color:var(--green);font-weight:600}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.toolbar select{background:var(--surface);border:1px solid var(--border);color:var(--text);padding:10px 14px;border-radius:999px;font-size:15px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.why div{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px}
+.why .ic{font-size:30px}
+.why p{color:var(--muted);font-size:14px;margin-top:6px}
+.team-group{border-radius:20px;overflow:hidden;margin-bottom:20px}
+.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.team-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.team-grid{grid-template-columns:repeat(5,1fr)}}
+.member{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;text-align:center;cursor:pointer;padding-bottom:14px}
+.member:hover{border-color:var(--accent)}
+.member img{width:100%;aspect-ratio:3/3.4;object-fit:cover}
+.member h3{font-size:20px;margin-top:10px;padding:0 8px}
+.member p{color:var(--accent2);font-size:13px;font-weight:600;padding:0 8px}
+footer{background:#02081a;border-top:1px solid var(--border);margin-top:30px;padding:38px 0 90px}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px}
+footer h3{font-size:21px;margin-bottom:12px;text-transform:uppercase}
+footer a,footer p{color:var(--muted);display:block;margin:7px 0;font-size:15px}
+footer a:hover{color:var(--accent2)}
+.pay{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:7px 14px;margin:4px 4px 0 0;font-weight:700;color:var(--text)!important}
+.copy{text-align:center;color:var(--muted);border-top:1px solid var(--border);margin-top:28px;padding-top:18px;font-size:14px}
+.view{display:none}
+.view.on{display:block}
+.page{padding:26px 0}
+.page h1{font-size:40px;text-transform:uppercase;margin-bottom:14px}
+.page h1 em{color:var(--accent2);font-style:normal}
+.box{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:16px}
+.box h3{font-size:23px;margin-bottom:8px}
+.box p,.box li{color:var(--muted)}
+.box ul{padding-left:20px}
+details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{color:var(--muted);margin-top:8px}
+.crumb{color:var(--muted);font-size:14px;margin:18px 0}
+.pd{display:grid;gap:24px}
+@media(min-width:860px){.pd{grid-template-columns:1fr 1fr}}
+.pd .main-img{border-radius:18px;width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--border)}
+.thumbs{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:12px;cursor:pointer;border:2px solid transparent}
+.thumbs img.on{border-color:var(--accent2)}
+.pd h1{font-size:40px;text-transform:uppercase}
+.opts{margin:16px 0}
+.opts b{display:block;margin-bottom:8px}
+.chip{background:var(--surface);border:1px solid var(--border);color:var(--text);padding:8px 16px;border-radius:999px;margin:0 6px 8px 0;font-weight:600}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.qty{display:inline-flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px}
+.qty button{background:none;border:none;color:var(--text);font-size:20px;font-weight:700}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.actions .btn{flex:1;text-align:center;min-width:150px}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:90;display:none}
+.overlay.on{display:block}
+.drawer{position:fixed;top:0;right:-100%;width:min(420px,94vw);height:100%;background:var(--surface);z-index:95;transition:.3s;padding:20px;overflow-y:auto}
+.drawer.on{right:0}
+.drawer h2{font-size:28px;margin-bottom:16px}
+.citem{display:flex;gap:12px;border-bottom:1px solid var(--border);padding:12px 0}
+.citem img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.citem small{color:var(--muted);display:block}
+.rm{background:none;border:none;color:#fb7185;font-weight:700}
+.modal{position:fixed;inset:0;z-index:96;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.modal .in{background:var(--surface);border:1px solid var(--border);border-radius:20px;max-width:520px;width:100%;max-height:90vh;overflow-y:auto;padding:24px;position:relative;z-index:97}
+.modal .in img{border-radius:14px;width:100%;aspect-ratio:3/2.6;object-fit:cover;object-position:top}
+.x{position:absolute;top:12px;right:12px;background:var(--bg);color:#fff;border:1px solid var(--border);width:36px;height:36px;border-radius:50%;font-size:17px;z-index:2}
+form label{display:block;font-weight:600;margin:14px 0 6px}
+form input,form textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:15px}
+.radio{display:flex;gap:10px;flex-wrap:wrap}
+.radio label{background:var(--bg);border:1px solid var(--border);padding:11px 16px;border-radius:12px;cursor:pointer;margin:0}
+.radio input{width:auto;margin-right:6px}
+.total{font-size:19px;font-weight:700;display:flex;justify-content:space-between;margin:14px 0}
+.toast{position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:var(--green);color:#fff;font-weight:700;padding:12px 24px;border-radius:999px;z-index:120;display:none;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.bnav{position:fixed;bottom:0;left:0;right:0;background:rgba(4,13,33,.97);border-top:1px solid var(--border);display:flex;z-index:80}
+.bnav button{flex:1;background:none;border:none;color:var(--muted);padding:9px 0 11px;font-size:12px;font-weight:600}
+.bnav button span{display:block;font-size:20px}
+@media(min-width:860px){.bnav{display:none}footer{padding-bottom:38px}}
+@media(max-width:640px){.logo small{display:none}.logo b{font-size:17px}.search{order:3;flex-basis:100%}.head{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="announce"><span>Welcome National Sports Zone Lakshmipur &nbsp;•&nbsp; Cash on Delivery all over Bangladesh &nbsp;•&nbsp; Order on WhatsApp: 01878575412 &nbsp;•&nbsp; Play • Wear • Be Inspired</span></div>
+<header><div class="wrap">
+  <div class="head">
+    <a class="logo" href="#" onclick="go('home');return false"><img src="assets/logo.jpg" alt="National Sports Zone"><span><b>NATIONAL SPORTS ZONE</b><br><small>PLAY • WEAR • BE INSPIRED</small></span></a>
+    <div class="search"><input id="search" type="text" placeholder="Search jerseys… (try: Argentina, Italy, Real Madrid)" autocomplete="off"><div class="suggest" id="suggest"></div></div>
+    <button class="iconbtn" onclick="go('wishlist')" title="Wishlist">♥<span class="badge" id="wishCount" style="display:none">0</span></button>
+    <button class="iconbtn" onclick="openCart()" title="Cart">🛒<span class="badge" id="cartCount" style="display:none">0</span></button>
+  </div>
+  <nav id="nav"></nav>
+</div></header>
+<main class="wrap">
+<div class="view on" id="view-home">
+  <div class="hero"><img src="assets/hero-navy.jpg" alt="National Sports Zone jerseys">
+    <div class="over"><h1>Wear Your<br><em>Passion</em></h1>
+    <p>Premium football jerseys from National Sports Zone, Lakshmipur. Cash on Delivery — pay after receiving your product.</p>
+    <div><button class="btn" onclick="go('shop')">Shop All Jerseys</button>
+    <a class="btn wa" target="_blank" href="https://wa.me/8801878575412?text=Hello%20National%20Sports%20Zone!%20I%20want%20to%20order%20a%20jersey.">WhatsApp Order</a></div></div>
+  </div>
+  <section><div class="sec-head"><h2>Shop by <em>Category</em></h2></div>
+    <div class="cats">
+      <div class="cat" onclick="go('shop')"><div class="ic">👕</div><b>All Jerseys</b></div>
+      <div class="cat" onclick="go('new')"><div class="ic">✨</div><b>New Arrivals</b></div>
+      <div class="cat" onclick="go('best')"><div class="ic">🔥</div><b>Best Selling</b></div>
+      <div class="cat" onclick="openProduct('real-madrid')"><div class="ic">⚽</div><b>Real Madrid</b></div>
+      <div class="cat" onclick="go('team')"><div class="ic">👥</div><b>Our Team</b></div>
+      <div class="cat" onclick="go('help')"><div class="ic">❓</div><b>Help &amp; Support</b></div>
+    </div></section>
+  <section><div class="sec-head"><h2>Featured <em>Jerseys</em></h2><button class="btn ghost" onclick="go('shop')">View All</button></div><div class="grid" id="featured"></div></section>
+  <section><div class="sec-head"><h2>New <em>Arrivals</em></h2></div><div class="grid" id="newArrivals"></div></section>
+  <section><div class="sec-head"><h2>Best <em>Selling</em></h2></div><div class="grid" id="bestSelling"></div></section>
+  <section><div class="sec-head"><h2>Why Choose <em>Us</em></h2></div>
+    <div class="why">
+      <div><div class="ic">💵</div><b>Cash on Delivery</b><p>Pay after receiving your product — no advance needed.</p></div>
+      <div><div class="ic">🚚</div><b>Fast Delivery</b><p>Tk 50 inside Lakshmipur, Tk 150 outside Lakshmipur.</p></div>
+      <div><div class="ic">📱</div><b>bKash / Nagad</b><p>Easy mobile payment on 01878575412.</p></div>
+      <div><div class="ic">✅</div><b>Quality Checked</b><p>Every jersey is checked before delivery.</p></div>
+    </div></section>
+  <section id="homeTeam"></section>
+</div>
+<div class="view" id="view-shop"><div class="page">
+  <h1 id="shopTitle">All <em>Jerseys</em></h1>
+  <div class="toolbar">
+    <select id="sortSel" onchange="renderShop()"><option value="pop">Sort: Popular</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name: A–Z</option></select>
+    <select id="sizeSel" onchange="renderShop()"><option value="">All Sizes</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+  </div>
+  <div class="grid" id="shopGrid"></div>
+  <p id="shopEmpty" style="color:var(--muted);display:none">No jersey found. Try another search.</p>
+</div></div>
+<div class="view" id="view-product"><div id="productBox"></div>
+  <section><div class="sec-head"><h2>Related <em>Jerseys</em></h2></div><div class="grid" id="related"></div></section></div>
+<div class="view" id="view-wishlist"><div class="page"><h1>My <em>Wishlist</em></h1><div class="grid" id="wishGrid"></div><p id="wishEmpty" style="color:var(--muted)">Your wishlist is empty. Tap ♥ on any jersey to save it here.</p></div></div>
+<div class="view" id="view-reviews"><div class="page"><h1>Customer <em>Reviews</em></h1>
+  <div class="box"><h3>⭐⭐⭐⭐⭐ “Great quality jersey!”</h3><p>Ordered the Argentina jersey — fabric and fitting are very good. Delivery was quick in Lakshmipur.</p></div>
+  <div class="box"><h3>⭐⭐⭐⭐⭐ “Trusted shop”</h3><p>Cash on Delivery made it easy. The Real Madrid jersey looks exactly like the photo.</p></div>
+  <div class="box"><h3>⭐⭐⭐⭐⭐ “Best price”</h3><p>Got the Italy jersey in my favourite colour. National Sports Zone is now my go-to jersey shop.</p></div>
+</div></div>
+<div class="view" id="view-about"><div class="page"><h1>About <em>Us</em></h1>
+  <div class="box"><p><b>National Sports Zone</b> — Play • Wear • Be Inspired. We sell premium football jerseys from South Station, Lakshmipur Sadar, Lakshmipur - 3700, Bangladesh, with Cash on Delivery all over Bangladesh. Order easily on WhatsApp: <b>01878575412</b>.</p></div>
+  <div id="aboutTeam"></div></div></div>
+<div class="view" id="view-team"><div class="page"><h1>Our <em>Team</em></h1><div id="teamBox"></div></div></div>
+<div class="view" id="view-contact"><div class="page"><h1>Contact <em>Us</em></h1>
+  <div class="box"><h3>National Sports Zone</h3>
+  <p>📍 South Station, Lakshmipur Sadar, Lakshmipur - 3700, Bangladesh</p>
+  <p>📞 Phone / WhatsApp: <a href="tel:+8801878575412">01878575412</a></p>
+  <p>✉️ Email: <a href="mailto:abdullahalif259@gmail.com">abdullahalif259@gmail.com</a></p>
+  <p>📘 Facebook: <a target="_blank" href="https://www.facebook.com/nationalsportszone">facebook.com/nationalsportszone</a></p>
+  <div class="actions"><a class="btn wa" target="_blank" href="https://wa.me/8801878575412">Message on WhatsApp</a>
+  <a class="btn" href="tel:+8801878575412">Call Now</a>
+  <a class="btn ghost" target="_blank" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdullahalif259@gmail.com">Send Email with Gmail</a></div></div>
+</div></div>
+<div class="view" id="view-help"><div class="page"><h1>Help &amp; <em>Support</em></h1>
+  <div class="box"><h3>How to Order</h3><ul>
+    <li>Choose your jersey, colour and size.</li>
+    <li>Tap “Buy Now” and fill in your name, mobile number and address — your order will open in WhatsApp, just press Send.</li>
+    <li>Or order directly on WhatsApp: <b>01878575412</b>.</li></ul></div>
+  <div class="box"><h3>Delivery &amp; Payment</h3>
+    <p>🚚 Delivery charge: <b>Tk 50</b> inside Lakshmipur, <b>Tk 150</b> outside Lakshmipur.</p>
+    <p>💵 Cash on Delivery: pay after receiving your product.</p>
+    <p>📱 bKash / Nagad: <b>01878575412</b></p></div>
+  <div class="box"><h3>Size Guide</h3><p>S, M, L, XL, XXL available on most jerseys. England jersey is Size L. If you are unsure, message us on WhatsApp and we will help you choose.</p></div>
+  <div class="box"><h3>Exchange &amp; Return</h3><p>If you receive a wrong or damaged product, contact us on WhatsApp within 24 hours with a photo and we will help you.</p></div>
+  <h2 class="cond" style="font-size:30px;margin:22px 0 14px">Frequently Asked <span style="color:var(--accent2)">Questions</span></h2>
+  <details><summary>How do I pay?</summary><p>Cash on Delivery (pay after receiving), or bKash / Nagad on 01878575412.</p></details>
+  <details><summary>What is the delivery charge?</summary><p>Tk 50 inside Lakshmipur and Tk 150 outside Lakshmipur.</p></details>
+  <details><summary>How do I order?</summary><p>Pick a jersey on this website and tap Buy Now, or message us on WhatsApp 01878575412.</p></details>
+  <details><summary>Which sizes are available?</summary><p>Most jerseys: S, M, L, XL, XXL. England jersey: Size L.</p></details>
+  <div class="box" style="margin-top:18px"><h3>Still need help?</h3>
+    <div class="actions"><a class="btn wa" target="_blank" href="https://wa.me/8801878575412">WhatsApp</a>
+    <a class="btn" href="tel:+8801878575412">Call Us</a>
+    <a class="btn ghost" target="_blank" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdullahalif259@gmail.com">Email Us</a>
+    <a class="btn ghost" target="_blank" href="https://www.facebook.com/nationalsportszone">Facebook Page</a></div></div>
+</div></div>
+<div class="view" id="view-seller"><div class="page"><h1>Become a <em>Seller</em></h1>
+  <div class="box"><p>Want to sell your jerseys through National Sports Zone? Send your application on WhatsApp — our team will review it and contact you. Seller products are published only after owner approval.</p>
+  <div class="actions"><a class="btn wa" target="_blank" href="https://wa.me/8801878575412?text=Hello%20National%20Sports%20Zone!%20I%20want%20to%20become%20a%20seller.">Apply on WhatsApp</a></div></div>
+</div></div>
+<div class="view" id="view-checkout"><div class="page"><h1>Check<em>out</em></h1>
+  <div class="box" id="checkoutItems"></div>
+  <form class="box" id="checkoutForm"><h3>Your Information</h3>
+    <label>Full Name *</label><input id="coName" required placeholder="Your name">
+    <label>Mobile Number *</label><input id="coPhone" required placeholder="01XXXXXXXXX" inputmode="tel">
+    <label>Full Address *</label><textarea id="coAddr" required rows="2" placeholder="House, road, area, district"></textarea>
+    <label>Delivery Area *</label>
+    <div class="radio">
+      <label><input type="radio" name="area" value="50" checked onchange="renderCheckout()">Inside Lakshmipur — Tk 50</label>
+      <label><input type="radio" name="area" value="150" onchange="renderCheckout()">Outside Lakshmipur — Tk 150</label>
+    </div>
+    <label>Payment Method *</label>
+    <div class="radio">
+      <label><input type="radio" name="pay" value="Cash on Delivery" checked>Cash on Delivery</label>
+      <label><input type="radio" name="pay" value="bKash">bKash</label>
+      <label><input type="radio" name="pay" value="Nagad">Nagad</label>
+    </div>
+    <p style="color:var(--muted);margin-top:10px">bKash / Nagad number: <b style="color:var(--text)">01878575412</b> · Cash on Delivery means pay after receiving your product.</p>
+    <div class="total"><span>Total</span><span id="coTotal">Tk 0</span></div>
+    <button class="btn green" type="submit" style="width:100%">Place Order on WhatsApp</button>
+    <p style="color:var(--muted);font-size:14px;margin-top:10px">Your order details will open in WhatsApp — just press Send and we will confirm your order.</p>
+  </form>
+</div></div>
+</main>
+<footer><div class="wrap">
+  <div class="foot">
+    <div><a class="logo" href="#" onclick="go('home');return false"><img src="assets/logo.jpg" alt=""><span><b>NATIONAL SPORTS ZONE</b><br><small>PLAY • WEAR • BE INSPIRED</small></span></a>
+      <p>Premium football jerseys with Cash on Delivery all over Bangladesh.</p></div>
+    <div><h3>Quick Links</h3>
+      <a href="#" onclick="go('home');return false">Home</a><a href="#" onclick="go('shop');return false">All Jerseys</a>
+      <a href="#" onclick="go('new');return false">New Arrivals</a><a href="#" onclick="go('best');return false">Best Selling</a>
+      <a href="#" onclick="go('reviews');return false">Reviews</a><a href="#" onclick="go('about');return false">About</a>
+      <a href="#" onclick="go('team');return false">Our Team</a><a href="#" onclick="go('contact');return false">Contact</a>
+      <a href="#" onclick="go('help');return false">Help &amp; Support</a><a href="#" onclick="go('seller');return false">Become a Seller</a></div>
+    <div><h3>Contact</h3>
+      <p>📍 South Station, Lakshmipur Sadar,<br>Lakshmipur - 3700, Bangladesh</p>
+      <a href="tel:+8801878575412">📞 01878575412</a>
+      <a target="_blank" href="https://wa.me/8801878575412">💬 WhatsApp: 01878575412</a>
+      <a href="mailto:abdullahalif259@gmail.com">✉️ abdullahalif259@gmail.com</a></div>
+    <div><h3>Payment Methods</h3>
+      <span class="pay">Cash on Delivery</span><span class="pay">bKash</span><span class="pay">Nagad</span>
+      <h3 style="margin-top:20px">Follow Us</h3>
+      <a target="_blank" href="https://www.facebook.com/nationalsportszone">📘 Facebook</a>
+      <a target="_blank" href="https://www.instagram.com/abdullahalif2592026/">📸 Instagram</a>
+      <a target="_blank" href="https://wa.me/8801878575412">💬 WhatsApp</a></div>
+  </div>
+  <div class="copy">© 2026 National Sports Zone, Lakshmipur. All rights reserved. Play • Wear • Be Inspired</div>
+</div></footer>
+<div class="bnav">
+  <button onclick="go('home')"><span>🏠</span>Home</button>
+  <button onclick="go('shop')"><span>👕</span>Jerseys</button>
+  <button onclick="go('team')"><span>👥</span>Team</button>
+  <button onclick="openCart()"><span>🛒</span>Cart</button>
+  <button onclick="go('help')"><span>❓</span>Help</button>
+</div>
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+<aside class="drawer" id="cartDrawer">
+  <button class="x" onclick="closeAll()">✕</button><h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <div class="total"><span>Subtotal</span><span id="cartTotal">Tk 0</span></div>
+  <p style="color:var(--muted);font-size:14px">Delivery charge (Tk 50 inside Lakshmipur / Tk 150 outside) will be added at checkout.</p>
+  <button class="btn green" style="width:100%;margin-top:14px" onclick="closeAll();go('checkout')">Checkout</button>
+  <button class="btn ghost" style="width:100%;margin-top:10px" onclick="closeAll()">Continue Shopping</button>
+</aside>
+<div class="modal" id="memberModal"><div class="in" id="memberBox"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const WA='8801878575412';
+const SIZES=['S','M','L','XL','XXL'];
+const PRODUCTS=[
+ {id:'england',name:'England Jersey',price:350,old:400,badge:'Sale',sizes:['L'],featured:true,best:true,
+  colors:[['Navy','assets/england-navy.jpg'],['Red','assets/england-red.jpg'],['Black','assets/england-black.jpg'],['Green','assets/england-green.jpg'],['Sky Blue','assets/england-sky-blue.jpg']],
+  desc:'England football jersey in 5 beautiful colours. Premium fabric, comfortable fitting. Size L available.'},
+ {id:'italy',name:'Italy Jersey',price:400,badge:'',sizes:SIZES,featured:true,best:true,
+  colors:[['Navy Blue','assets/italy-navy-blue.jpg'],['Red','assets/italy-red.jpg'],['Black','assets/italy-black.jpg'],['Green','assets/italy-green.jpg'],['Sky Blue','assets/italy-sky-blue.jpg'],['Yellow','assets/italy-yellow.jpg'],['Orange','assets/italy-orange.jpg'],['Pink','assets/italy-pink.jpg'],['Purple','assets/italy-purple.jpg'],['Maroon','assets/italy-maroon.jpg']],
+  desc:'Italy football jersey in 10 attractive colours. Premium fabric, comfortable fitting. Sizes S to XXL.'},
+ {id:'argentina',name:'Argentina Jersey',price:400,badge:'New',sizes:SIZES,featured:true,best:true,isNew:true,
+  colors:[['Sky Blue & White','assets/argentina.jpg']],desc:'Argentina football jersey — sky blue and white stripes, premium quality. Sizes S to XXL.'},
+ {id:'brazil',name:'Brazil Jersey',price:400,badge:'New',sizes:SIZES,featured:true,isNew:true,
+  colors:[['Yellow','assets/brazil.jpg']],desc:'Brazil football jersey in classic yellow. Premium fabric, comfortable fitting. Sizes S to XXL.'},
+ {id:'france',name:'France Jersey',price:400,badge:'New',sizes:SIZES,isNew:true,
+  colors:[['Blue','assets/france.jpg']],desc:'France football jersey in royal blue. Premium quality. Sizes S to XXL.'},
+ {id:'argentina-black',name:'Argentina Black Jersey',price:400,badge:'New',sizes:SIZES,isNew:true,best:true,
+  colors:[['Black','assets/argentina-black.jpg']],desc:'Argentina Black edition jersey — smart black look. Sizes S to XXL.'},
+ {id:'croatia',name:'Croatia Jersey',price:400,badge:'New',sizes:SIZES,isNew:true,
+  colors:[['Red & White','assets/croatia.jpg']],desc:'Croatia football jersey with iconic red and white checks. Sizes S to XXL.'},
+ {id:'real-madrid',name:'Real Madrid Jersey',price:400,badge:'New',sizes:SIZES,featured:true,isNew:true,best:true,
+  colors:[['White','assets/real-madrid-white.jpg'],['Black','assets/real-madrid-black.jpg'],['Red','assets/real-madrid-red.jpg'],['Blue','assets/real-madrid-blue.jpg']],
+  desc:'Real Madrid jersey in White, Black, Red and Blue. Premium style edition. Sizes S to XXL.'}
+];
+const TEAM=[
+ ['Abdullah Alif','Owner','assets/team/owner-abdullah.jpg','Founder and owner of National Sports Zone. He leads the shop, product selection and customer service, and has been serving jersey lovers in Lakshmipur and all over Bangladesh with trust and care.'],
+ ['MD Kobir Hossain','Chairman & Website Developer','assets/team/chairman.jpg','Chairman of National Sports Zone and our Website Developer. A trusted, long-serving team member who guides the company and keeps our online shop running smoothly.'],
+ ['Shuba Akter','Manager','assets/team/manager.jpg','Manager of National Sports Zone. She manages daily shop operations and customer orders with dedication, and is a trusted, long-serving member of our team.'],
+ ['Mahmudul Hasan','Assistant Manager & Graphic Designer','assets/team/assistant-manager.jpg','Assistant Manager and Graphic Designer. He supports shop management and designs our product presentations. A trusted, long-serving team member.'],
+ ['Ayesha Jahan','Director & Graphic Designer','assets/team/director.jpg','Director and Graphic Designer of National Sports Zone. She leads creative design work for the shop and is a trusted, long-serving member of our team.'],
+ ['Evan Chowdhury','Website Developer','assets/team/website-developer.jpg','Website Developer at National Sports Zone. He builds and maintains our website so customers can shop easily. A trusted, long-serving team member.'],
+ ['Tanjila Akther','Assistant','assets/team/tanjila-akther.jpg','Assistant at National Sports Zone. She helps with customer support and daily shop work, and is a trusted, long-serving member of our team.'],
+ ['Yeasin Arafat','Assistant & Website Developer','assets/team/yeasin-arafat.jpg','Assistant and Website Developer. He supports website work and customer service at National Sports Zone, and is a trusted member of our team.'],
+ ['Farhanul Islam','Assistant & Digital Marketer','assets/team/farhanul-islam.jpg','Assistant and Digital Marketer at National Sports Zone. He helps promote our jerseys online and supports customers, and is a trusted member of our team.']
+];
+const NAV=[['home','Home'],['shop','All Jerseys'],['new','New Arrivals'],['best','Best Selling'],['reviews','Reviews'],['about','About'],['team','Our Team'],['contact','Contact'],['help','Help & Support'],['seller','Become a Seller']];
+let cart=JSON.parse(localStorage.getItem('nsz_cart')||'[]');
+let wish=JSON.parse(localStorage.getItem('nsz_wish')||'[]');
+let shopFilter='all',cur=null,curColor=0,curSize='',curQty=1;
+const $=id=>document.getElementById(id);
+const tk=n=>'Tk '+n.toLocaleString('en-IN');
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200)}
+function save(){localStorage.setItem('nsz_cart',JSON.stringify(cart));localStorage.setItem('nsz_wish',JSON.stringify(wish));badges()}
+function badges(){const c=cart.reduce((s,i)=>s+i.qty,0);$('cartCount').textContent=c;$('cartCount').style.display=c?'flex':'none';$('wishCount').textContent=wish.length;$('wishCount').style.display=wish.length?'flex':'none'}
+function go(v){
+  if(v==='new'||v==='best'){shopFilter=v;$('shopTitle').innerHTML=v==='new'?'New <em>Arrivals</em>':'Best <em>Selling</em>';renderShop();v='shop'}
+  else if(v==='shop'){shopFilter='all';$('shopTitle').innerHTML='All <em>Jerseys</em>';renderShop()}
+  document.querySelectorAll('.view').forEach(e=>e.classList.remove('on'));
+  $('view-'+v).classList.add('on');
+  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+  if(v==='wishlist')renderWish();
+  if(v==='checkout')renderCheckout();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+$('nav').innerHTML=NAV.map(([v,l])=>`<button data-v="${v}" onclick="go('${v}')">${l}</button>`).join('');
+function card(p){
+  const tag=p.badge?`<span class="tag ${p.badge==='New'?'new':''}">${p.badge}</span>`:(p.featured?'<span class="tag feat">Featured</span>':'');
+  return `<div class="card" onclick="openProduct('${p.id}')">${tag}
+    <img src="${p.colors[0][1]}" alt="${p.name}" loading="lazy">
+    <div class="bd"><h3>${p.name}</h3>
+    <div class="price">${tk(p.price)} ${p.old?`<s>${tk(p.old)}</s>`:''}</div>
+    <div class="stock">● In Stock</div>
+    <div style="color:var(--muted);font-size:13px">${p.colors.length} colour${p.colors.length>1?'s':''} • Size ${p.sizes.join(', ')}</div></div></div>`;
+}
+function renderShop(list){
+  let items=list||PRODUCTS.filter(p=>shopFilter==='all'?true:shopFilter==='new'?p.isNew:p.best);
+  const sz=$('sizeSel').value; if(sz)items=items.filter(p=>p.sizes.includes(sz));
+  const s=$('sortSel').value;
+  items=[...items].sort((a,b)=>s==='low'?a.price-b.price:s==='high'?b.price-a.price:s==='name'?a.name.localeCompare(b.name):0);
+  $('shopGrid').innerHTML=items.map(card).join('');
+  $('shopEmpty').style.display=items.length?'none':'block';
+}
+$('featured').innerHTML=PRODUCTS.filter(p=>p.featured).map(card).join('');
+$('newArrivals').innerHTML=PRODUCTS.filter(p=>p.isNew).slice(0,4).map(card).join('');
+$('bestSelling').innerHTML=PRODUCTS.filter(p=>p.best).map(card).join('');
+function openProduct(id){
+  cur=PRODUCTS.find(p=>p.id===id);curColor=0;curSize=cur.sizes.includes('L')?'L':cur.sizes[0];curQty=1;
+  drawProduct();go('product');
+  $('related').innerHTML=PRODUCTS.filter(p=>p.id!==id).slice(0,4).map(card).join('');
+}
+function drawProduct(){
+  const p=cur,inWish=wish.includes(p.id);
+  $('productBox').innerHTML=`
+  <div class="crumb"><a href="#" onclick="go('home');return false">Home</a> › <a href="#" onclick="go('shop');return false">All Jerseys</a> › ${p.name}</div>
+  <div class="pd">
+    <div><img class="main-img" src="${p.colors[curColor][1]}" alt="${p.name}">
+      <div class="thumbs">${p.colors.map((c,i)=>`<img src="${c[1]}" title="${c[0]}" class="${i===curColor?'on':''}" onclick="curColor=${i};drawProduct()">`).join('')}</div></div>
+    <div>
+      <h1>${p.name}</h1>
+      <div class="price" style="font-size:30px">${tk(p.price)} ${p.old?`<s>${tk(p.old)}</s>`:''}</div>
+      <div class="stock">● In Stock</div>
+      <p style="color:var(--muted);margin:12px 0">${p.desc}</p>
+      <div class="opts"><b>Colour: ${p.colors[curColor][0]}</b>
+        ${p.colors.map((c,i)=>`<button class="chip ${i===curColor?'on':''}" onclick="curColor=${i};drawProduct()">${c[0]}</button>`).join('')}</div>
+      <div class="opts"><b>Size</b>
+        ${p.sizes.map(s=>`<button class="chip ${s===curSize?'on':''}" onclick="curSize='${s}';drawProduct()">${s}</button>`).join('')}</div>
+      <div class="opts"><b>Quantity</b>
+        <span class="qty"><button onclick="curQty=Math.max(1,curQty-1);drawProduct()">−</button>${curQty}<button onclick="curQty++;drawProduct()">+</button></span></div>
+      <div class="actions">
+        <button class="btn green" onclick="addCart(true)">Buy Now</button>
+        <button class="btn" onclick="addCart(false)">Add to Cart</button>
+      </div>
+      <div class="actions">
+        <a class="btn wa" target="_blank" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello National Sports Zone! I want to order: '+p.name+' ('+p.colors[curColor][0]+', Size '+curSize+') — '+tk(p.price))}">Order on WhatsApp</a>
+        <button class="btn ghost" onclick="toggleWish('${p.id}')">${inWish?'♥ Saved':'♡ Wishlist'}</button>
+        <button class="btn ghost" onclick="shareProduct()">Share</button>
+      </div>
+      <div class="box">
+        <p>🚚 Delivery: Tk 50 inside Lakshmipur • Tk 150 outside Lakshmipur</p>
+        <p>💵 Cash on Delivery — pay after receiving your product</p>
+        <p>📱 bKash / Nagad: 01878575412</p>
+        <p>🏪 Sold by: <b style="color:var(--text)">National Sports Zone</b>, South Station, Lakshmipur Sadar, Lakshmipur - 3700</p>
+      </div>
+    </div>
+  </div>`;
+}
+function shareProduct(){
+  const t=cur.name+' — '+tk(cur.price)+' at National Sports Zone';
+  if(navigator.share)navigator.share({title:t,text:t,url:location.href});
+  else{if(navigator.clipboard)navigator.clipboard.writeText(t+' '+location.href);toast('Link copied!')}
+}
+function addCart(buyNow){
+  const key=cur.id+'|'+cur.colors[curColor][0]+'|'+curSize;
+  const ex=cart.find(i=>i.key===key);
+  if(ex)ex.qty+=curQty;
+  else cart.push({key,id:cur.id,name:cur.name,color:cur.colors[curColor][0],size:curSize,price:cur.price,qty:curQty,img:cur.colors[curColor][1]});
+  save();toast('Added to cart ✓');
+  if(buyNow)go('checkout');else openCart();
+}
+function toggleWish(id){
+  wish=wish.includes(id)?wish.filter(w=>w!==id):[...wish,id];save();
+  toast(wish.includes(id)?'Saved to wishlist ♥':'Removed from wishlist');
+  if(cur&&$('view-product').classList.contains('on'))drawProduct();
+  if($('view-wishlist').classList.contains('on'))renderWish();
+}
+function renderWish(){
+  const items=PRODUCTS.filter(p=>wish.includes(p.id));
+  $('wishGrid').innerHTML=items.map(card).join('');
+  $('wishEmpty').style.display=items.length?'none':'block';
+}
+function openCart(){renderCart();$('overlay').classList.add('on');$('cartDrawer').classList.add('on')}
+function closeAll(){$('overlay').classList.remove('on');$('cartDrawer').classList.remove('on');$('memberModal').classList.remove('on')}
+function renderCart(){
+  $('cartItems').innerHTML=cart.length?cart.map((i,x)=>`
+    <div class="citem"><img src="${i.img}"><div style="flex:1"><b>${i.name}</b>
+    <small>${i.color} • Size ${i.size}</small><small>${tk(i.price)} × ${i.qty} = <b style="color:var(--accent2)">${tk(i.price*i.qty)}</b></small>
+    <button class="rm" onclick="cart.splice(${x},1);save();renderCart()">Remove</button></div></div>`).join('')
+    :'<p style="color:var(--muted)">Your cart is empty.</p>';
+  $('cartTotal').textContent=tk(cart.reduce((s,i)=>s+i.price*i.qty,0));
+}
+function renderCheckout(){
+  const area=+document.querySelector('input[name=area]:checked').value;
+  const sub=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  $('checkoutItems').innerHTML=(cart.length?cart.map(i=>`<p style="color:var(--muted)">${i.name} (${i.color}, Size ${i.size}) × ${i.qty} — <b style="color:var(--text)">${tk(i.price*i.qty)}</b></p>`).join(''):'<p style="color:var(--muted)">Your cart is empty. Please add a jersey first.</p>')
+    +`<p style="color:var(--muted);margin-top:8px">Subtotal: ${tk(sub)}<br>Delivery charge: ${tk(area)}</p>`;
+  $('coTotal').textContent=tk(sub+area);
+}
+$('checkoutForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!cart.length){toast('Your cart is empty');return}
+  const area=document.querySelector('input[name=area]:checked');
+  const pay=document.querySelector('input[name=pay]:checked').value;
+  const sub=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  const lines=['Hello National Sports Zone! I want to order:','',
+    ...cart.map(i=>`• ${i.name} (${i.color}, Size ${i.size}) × ${i.qty} — ${tk(i.price*i.qty)}`),'',
+    'Subtotal: '+tk(sub),
+    'Delivery: '+tk(+area.value)+' ('+(+area.value===50?'Inside Lakshmipur':'Outside Lakshmipur')+')',
+    'Total: '+tk(sub+ +area.value),
+    'Payment: '+pay,'',
+    'Name: '+$('coName').value,
+    'Mobile: '+$('coPhone').value,
+    'Address: '+$('coAddr').value];
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n')),'_blank');
+  toast('Opening WhatsApp — press Send to confirm ✓');
+});
+const ALIAS={arjentina:'argentina',argentin:'argentina',brajil:'brazil',brasil:'brazil',frans:'france',kroatia:'croatia',englend:'england',itali:'italy',madrid:'real madrid',realmadrid:'real madrid',jershy:'jersey',jersy:'jersey',jarsi:'jersey'};
+function dist(a,b){const m=a.length,n=b.length,d=Array.from({length:m+1},(_,i)=>[i,...Array(n).fill(0)]);for(let j=0;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]}
+function searchProducts(q){
+  q=q.toLowerCase().trim();if(!q)return[];
+  const words=q.split(/\s+/).map(w=>ALIAS[w]||w);
+  return PRODUCTS.filter(p=>{
+    const name=p.name.toLowerCase();
+    return words.every(w=>name.includes(w)||name.split(/\s+/).some(nw=>dist(w,nw)<=2));
+  });
+}
+const sInput=$('search'),sBox=$('suggest');
+sInput.addEventListener('input',()=>{
+  const r=searchProducts(sInput.value);
+  if(!sInput.value.trim()){sBox.style.display='none';return}
+  sBox.innerHTML=r.length?r.map(p=>`<div onclick="sBox.style.display='none';openProduct('${p.id}')"><img src="${p.colors[0][1]}"><span><b>${p.name}</b><br><small style="color:var(--accent2)">${tk(p.price)}</small></span></div>`).join('')
+    :'<div style="color:var(--muted)">No jersey found</div>';
+  sBox.style.display='block';
+});
+sInput.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){const r=searchProducts(sInput.value);sBox.style.display='none';
+    shopFilter='all';$('shopTitle').innerHTML='Search <em>Results</em>';go('shop');renderShop(r);}
+});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))sBox.style.display='none'});
+function teamHTML(){
+  return `<div class="team-group"><img src="assets/team/team-group.jpg" alt="National Sports Zone Team"></div>
+  <div class="team-grid">${TEAM.map((m,i)=>`
+    <div class="member" onclick="openMember(${i})"><img src="${m[2]}" alt="${m[0]}" loading="lazy"><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('')}</div>`;
+}
+$('teamBox').innerHTML=teamHTML();
+$('aboutTeam').innerHTML='<h2 class="cond" style="font-size:32px;margin:10px 0 16px">Our <span style="color:var(--accent2)">Team</span></h2>'+teamHTML();
+$('homeTeam').innerHTML='<div class="sec-head"><h2>Our <em>Team</em></h2><button class="btn ghost" onclick="go(\'team\')">Meet the Team</button></div>'+teamHTML();
+function openMember(i){
+  const m=TEAM[i];
+  $('memberBox').innerHTML=`<button class="x" onclick="closeAll()">✕</button>
+    <img src="${m[2]}" alt="${m[0]}">
+    <h2 class="cond" style="font-size:32px;margin-top:16px">${m[0]}</h2>
+    <p style="color:var(--accent2);font-weight:700">${m[1]}</p>
+    <p style="color:var(--muted);margin-top:10px">${m[3]}</p>
+    <p style="color:var(--muted);margin-top:10px">🏪 National Sports Zone — Play • Wear • Be Inspired</p>`;
+  $('overlay').classList.add('on');$('memberModal').classList.add('on');
+}
+badges();renderShop();
+</script>
+</body>
+</html>
